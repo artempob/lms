@@ -51,3 +51,5 @@ docker compose --profile test stop postgres-test
 ```
 
 Тесты используют отдельную БД `localhost:55432/lms_test` и очищают её данные.
+
+[Авторские права](COPYRIGHT.md)
